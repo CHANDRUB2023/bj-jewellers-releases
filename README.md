@@ -18,14 +18,14 @@ Official public release repository for the **BJ JEWELLERS** Android Application,
 
 ---
 
-## Latest Production Release (v1.0.3 • Build 4)
+## Latest Production Release (v1.0.4 • Build 5)
 
 - **Release Date:** November 28, 2026
 - **Package Name:** `com.bjjewelllers.goldrate`
 - **Target Android Version:** Android 8.0 (API 26) through Android 15 / 16 (API 35/36)
-- **APK File:** `bj-jewellers-v1.0.3.apk`
+- **APK File:** `bj-jewellers-v1.0.4.apk`
 - **File Size:** ~1.49 MB (1,558,054 bytes)
-- **SHA-256 Checksum:** `22c10ac127461a3ac184345d6e1cb87acfcdfc0ebc7c935d0f15de045516bef`
+- **SHA-256 Checksum:** `b47c20c1d454ba85b8dea281fcedd0e52020d7c704c8cd2dd79fab823c7b78af`
 - **Signing Certificate Fingerprint (SHA-256):** `475d9c27ef4c735764b4838545c7170a184a3d67ff605dd0461d814c982ae7df`
 
 ### Verification Instructions
@@ -33,17 +33,16 @@ To verify the integrity and authentic digital signature of the downloaded APK:
 
 ```bash
 # Verify cryptographic hash
-certutil -hashfile bj-jewellers-v1.0.3.apk SHA256
+certutil -hashfile bj-jewellers-v1.0.4.apk SHA256
 
 # Verify production digital signature
-apksigner verify --verbose --print-certs bj-jewellers-v1.0.3.apk
+apksigner verify --verbose --print-certs bj-jewellers-v1.0.4.apk
 ```
 
 ---
 
-## Release Notes (v1.0.3)
-1. **Responsive UI Architecture:** Complete adaptive layout support across all screen sizes (320dp to 840dp) with zero text collisions or element truncation.
-2. **Standard Calculator Precision:** Auto-scrolling horizontal display for 20+ digit precision and responsive scrollable keypad in landscape/split-screen.
-3. **Desk Contacts Grid:** Optimized 2x2 action button layout on all device dimensions.
-4. **MSME Certificate Modal:** Full-screen responsive preview with safe system insets.
-5. **In-App Live Update Engine:** Instant asymmetric RSA-2048 manifest verification and direct CDN update installation.
+## Release Notes (v1.0.4)
+1. **Dashboard Refinement:** Cleanly removed the BJ JEWELLERS Selling Rate cards from the Android dashboard UI.
+2. **Improved Layout & Spacing:** Streamlined natural card transitions and eliminated unnecessary vertical gaps.
+3. **Simplified Live Rates Display:** Enhanced focus on official Coimbatore (CJA), Chennai (MJDTA), and International market rates.
+4. **In-App Live Update Engine:** Instant asymmetric RSA-2048 manifest verification and direct CDN update installation.
